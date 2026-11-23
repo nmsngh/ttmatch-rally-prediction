@@ -1,10 +1,10 @@
 # TTMatch Next-Shot Prediction
 
-This project predicts the next shot in a table tennis rally from its observed prefix. It also estimates the probability that the server wins the rally. The final submission placed **23rd out of 57**.
+This project predicts the next shot in a table tennis rally from its observed prefix. It also estimates the probability that the server wins the rally. The final submission placed **21st out of 55**.
 
 | Final submission | Public score | Private score | Final rank |
 | --- | ---: | ---: | ---: |
-| Terminal soft blend w050 | 0.42950 | 0.38425 | 23/57 |
+| Terminal soft blend w050 | 0.42950 | 0.38425 | 21/55 |
 
 ## Task and preprocessing
 
