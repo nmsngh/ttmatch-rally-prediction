@@ -1,6 +1,6 @@
 # TTMatch Next-Shot Prediction
 
-This project predicts the next shot in a table tennis rally from its observed prefix. It also estimates the probability that the server wins the rally. The final submission placed **21st out of 55**.
+This project predicts the next shot in a table tennis rally from its observed prefix. It also estimates the probability that the server wins the rally. The final submission placed **21st out of 55**. (Kaggle Competition in NCU)
 
 | Final submission | Public score | Private score | Final rank |
 | --- | ---: | ---: | ---: |
